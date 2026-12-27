@@ -1,5 +1,6 @@
 package ru.otus.danilchenko.model;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class ObjectForMessage {
@@ -11,5 +12,13 @@ public class ObjectForMessage {
 
     public void setData(List<String> data) {
         this.data = data;
+    }
+
+    public ObjectForMessage copy(){
+        final ObjectForMessage result = new ObjectForMessage();
+        final List<String> newData = new ArrayList<>(data.size());
+        newData.addAll(data);
+        result.setData(newData);
+        return result;
     }
 }
