@@ -3,8 +3,6 @@ package ru.otus.danilchenko.processor.homework;
 import ru.otus.danilchenko.model.Message;
 import ru.otus.danilchenko.processor.Processor;
 
-import java.util.Objects;
-
 public class SwapProcessor implements Processor {
 
 
