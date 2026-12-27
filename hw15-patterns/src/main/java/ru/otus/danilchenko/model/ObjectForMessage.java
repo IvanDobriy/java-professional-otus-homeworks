@@ -14,7 +14,7 @@ public class ObjectForMessage {
         this.data = data;
     }
 
-    public ObjectForMessage copy(){
+    public ObjectForMessage copy() {
         final ObjectForMessage result = new ObjectForMessage();
         final List<String> newData = new ArrayList<>(data.size());
         newData.addAll(data);

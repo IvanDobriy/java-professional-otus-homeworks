@@ -113,7 +113,47 @@ public class Message {
 
         Message message = (Message) o;
 
-        return id == message.id;
+        if (id != message.id) {
+            return false;
+        }
+
+        if (!field1.equals(message.getField1())) {
+            return false;
+        }
+        if (!field2.equals(message.getField2())) {
+            return false;
+        }
+        if (!field3.equals(message.getField3())) {
+            return false;
+        }
+        if (!field4.equals(message.getField4())) {
+            return false;
+        }
+        if (!field5.equals(message.getField5())) {
+            return false;
+        }
+        if (!field6.equals(message.getField6())) {
+            return false;
+        }
+        if (!field7.equals(message.getField7())) {
+            return false;
+        }
+        if (!field8.equals(message.getField8())) {
+            return false;
+        }
+        if (!field9.equals(message.getField9())) {
+            return false;
+        }
+        if (!field10.equals(message.getField10())) {
+            return false;
+        }
+        if (!field11.equals(message.getField11())) {
+            return false;
+        }
+        if (!field12.equals(message.getField12())) {
+            return false;
+        }
+        return field13.equals(message.getField13());
     }
 
     @Override
@@ -144,7 +184,7 @@ public class Message {
                 + field13 + '}';
     }
 
-    public Message copy(){
+    public Message copy() {
         return toBuilder().field13(field13.copy()).build();
     }
 
