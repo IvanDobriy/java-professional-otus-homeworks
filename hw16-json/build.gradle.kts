@@ -4,6 +4,8 @@ plugins {
 
 
 dependencies {
+    implementation(libs.jackson.databind)
+
     implementation(libs.logback)
     testImplementation(platform(libs.junit.bom))
     testImplementation(libs.junit.jupiter)
