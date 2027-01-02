@@ -1,4 +1,4 @@
-package ru.otus.model;
+package ru.otus.danilchenko.model;
 
 // Допустим, этот класс библиотечный, его нельзя менять
 public record Measurement(String name, double value) {

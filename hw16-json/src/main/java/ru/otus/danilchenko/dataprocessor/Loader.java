@@ -1,7 +1,9 @@
 package ru.otus.danilchenko.dataprocessor;
 
+import ru.otus.danilchenko.model.Measurement;
+
 import java.util.List;
-import ru.otus.model.Measurement;
+
 
 public interface Loader {
 
